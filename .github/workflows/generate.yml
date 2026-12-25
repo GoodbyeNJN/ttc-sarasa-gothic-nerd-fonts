@@ -1,9 +1,9 @@
 name: generate ttc fonts from ttf fonts
 
 on:
-  # runs every 6 hours
+  # runs every Tuesday and Saturday
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 6 * * 2,6'
   # allow manually trigger
   workflow_dispatch:
 
